@@ -1,0 +1,32 @@
+# Methode-Agent Production Configuration
+# Override any value via environment variables
+
+[server]
+host = "0.0.0.0"
+port = 8080
+
+[database]
+path = "data/methode.db"
+
+[llm]
+provider = "openai"
+model = "gpt-4o"
+api_key = ""
+base_url = "https://api.openai.com"
+max_retries = 3
+timeout_secs = 120
+
+[anthropic]
+api_key = ""
+
+[tavily]
+api_key = ""
+
+[exa]
+api_key = ""
+
+[browser]
+mcp_url = ""
+
+[minimax]
+api_key = ""

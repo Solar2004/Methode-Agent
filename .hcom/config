@@ -1,0 +1,14 @@
+# Methode-Agent hcom project config
+project: Methode-Agent
+root: /home/artorias/Projectos/Methode-Agent
+agents:
+  - name: MethodeProject-Orchestrator
+    role: orchestrator
+  - name: judo
+    role: core-engine
+  - name: poke
+    role: interface-api
+  - name: hiro
+    role: data-logic
+  - name: lute
+    role: quality-infra

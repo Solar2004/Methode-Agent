@@ -1,0 +1,19 @@
+[package]
+name = "methode-api"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+methode-core = { path = "../methode-core" }
+methode-domain = { path = "../methode-domain" }
+methode-memory = { path = "../methode-memory" }
+methode-llm = { path = "../methode-llm" }
+axum = "0.8"
+tower = "0.5"
+tower-http = { version = "0.6", features = ["cors", "auth"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tracing = "0.1"
+tokio = { version = "1", features = ["full"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+chrono = { version = "0.4", features = ["serde"] }

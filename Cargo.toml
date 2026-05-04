@@ -1,0 +1,38 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/methode-domain",
+    "crates/methode-core",
+    "crates/methode-llm",
+    "crates/methode-tools",
+    "crates/methode-memory",
+    "crates/methode-skills",
+    "crates/methode-api",
+    "crates/methode-web",
+    "crates/methode-voice",
+]
+
+[package]
+name = "methode"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+methode-api = { path = "crates/methode-api" }
+methode-core = { path = "crates/methode-core" }
+methode-llm = { path = "crates/methode-llm" }
+methode-memory = { path = "crates/methode-memory" }
+methode-tools = { path = "crates/methode-tools" }
+methode-skills = { path = "crates/methode-skills" }
+methode-web = { path = "crates/methode-web" }
+methode-voice = { path = "crates/methode-voice" }
+tokio = { version = "1", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+axum = "0.8"
+serde_json = "1"
+sqlx = { version = "0.8", features = ["runtime-tokio", "sqlite"] }
+
+[dev-dependencies]
+tower = "0.5"
+serde_json = "1"
